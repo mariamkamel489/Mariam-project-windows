@@ -1,0 +1,193 @@
+@model TrainingCenterMVC.ViewModels.DashboardViewModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<!-- Page Header -->
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon">
+            <i class="bi bi-speedometer2"></i>
+        </div>
+        <div>
+            <h1>Dashboard</h1>
+            <small>Welcome back! Here's what's happening in your training center.</small>
+        </div>
+    </div>
+    <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 fs-13">
+        <i class="bi bi-circle-fill me-1" style="font-size:8px"></i> System Online
+    </span>
+</div>
+
+<!-- Stat Cards -->
+<div class="row g-3 mb-4">
+    <div class="col-12 col-sm-6 col-xl">
+        <div class="stat-card" style="--stat-color: #6366f1">
+            <div class="stat-icon"><i class="bi bi-building"></i></div>
+            <div class="stat-body">
+                <div class="stat-number" data-value="@Model.TotalDepartments">0</div>
+                <div class="stat-label">Departments</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl">
+        <div class="stat-card" style="--stat-color: #0ea5e9">
+            <div class="stat-icon"><i class="bi bi-person-badge"></i></div>
+            <div class="stat-body">
+                <div class="stat-number" data-value="@Model.TotalInstructors">0</div>
+                <div class="stat-label">Instructors</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl">
+        <div class="stat-card" style="--stat-color: #10b981">
+            <div class="stat-icon"><i class="bi bi-people"></i></div>
+            <div class="stat-body">
+                <div class="stat-number" data-value="@Model.TotalTrainees">0</div>
+                <div class="stat-label">Trainees</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl">
+        <div class="stat-card" style="--stat-color: #f59e0b">
+            <div class="stat-icon"><i class="bi bi-journal-bookmark"></i></div>
+            <div class="stat-body">
+                <div class="stat-number" data-value="@Model.TotalCourses">0</div>
+                <div class="stat-label">Courses</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl">
+        <div class="stat-card" style="--stat-color: #ec4899">
+            <div class="stat-icon"><i class="bi bi-clipboard-data"></i></div>
+            <div class="stat-body">
+                <div class="stat-number" data-value="@Model.TotalCourseResults">0</div>
+                <div class="stat-label">Results</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- Department Overview -->
+    <div class="col-lg-8">
+        <div class="tc-card h-100">
+            <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-4">
+                    <h6 class="fw-bold mb-0">
+                        <i class="bi bi-bar-chart-fill text-primary me-2"></i>
+                        Department Overview
+                    </h6>
+                    <a asp-controller="Department" asp-action="Index" class="btn btn-sm btn-outline-primary">
+                        View All
+                    </a>
+                </div>
+
+                @if (Model.DepartmentStats.Any())
+                {
+                    <div class="table-responsive">
+                        <table class="table align-middle">
+                            <thead>
+                                <tr>
+                                    <th>Department</th>
+                                    <th class="text-center">Instructors</th>
+                                    <th class="text-center">Trainees</th>
+                                    <th class="text-center">Courses</th>
+                                    <th>Activity</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var dept in Model.DepartmentStats)
+                                {
+                                    var total = dept.InstructorCount + dept.TraineeCount + dept.CourseCount;
+                                    var maxTotal = Model.DepartmentStats.Max(d => d.InstructorCount + d.TraineeCount + d.CourseCount);
+                                    var pct = maxTotal > 0 ? (int)Math.Round((double)total / maxTotal * 100) : 0;
+                                    <tr>
+                                        <td>
+                                            <div class="d-flex align-items-center gap-2">
+                                                <div style="width:8px;height:8px;border-radius:50%;background:var(--primary)"></div>
+                                                <span class="fw-semibold">@dept.DepartmentName</span>
+                                            </div>
+                                        </td>
+                                        <td class="text-center">
+                                            <span class="badge bg-info-subtle text-info border border-info-subtle">@dept.InstructorCount</span>
+                                        </td>
+                                        <td class="text-center">
+                                            <span class="badge bg-success-subtle text-success border border-success-subtle">@dept.TraineeCount</span>
+                                        </td>
+                                        <td class="text-center">
+                                            <span class="badge bg-warning-subtle text-warning border border-warning-subtle">@dept.CourseCount</span>
+                                        </td>
+                                        <td style="min-width: 120px">
+                                            <div class="degree-bar">
+                                                <div class="degree-bar-fill" style="width: @pct%"></div>
+                                            </div>
+                                            <small class="text-muted">@pct%</small>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <div class="empty-state">
+                        <div class="empty-state-icon"><i class="bi bi-building"></i></div>
+                        <p>No departments found. <a asp-controller="Department" asp-action="Create">Add one</a></p>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="col-lg-4">
+        <div class="tc-card h-100">
+            <div class="card-body">
+                <h6 class="fw-bold mb-4">
+                    <i class="bi bi-lightning-fill text-warning me-2"></i>
+                    Quick Actions
+                </h6>
+                <div class="d-grid gap-2">
+                    <a asp-controller="Department" asp-action="Create" class="btn btn-outline-primary text-start">
+                        <i class="bi bi-building-add"></i> Add Department
+                    </a>
+                    <a asp-controller="Instructor" asp-action="Create" class="btn btn-outline-info text-start">
+                        <i class="bi bi-person-badge"></i> Add Instructor
+                    </a>
+                    <a asp-controller="Trainee" asp-action="Create" class="btn btn-outline-success text-start">
+                        <i class="bi bi-person-plus"></i> Enroll Trainee
+                    </a>
+                    <a asp-controller="Course" asp-action="Create" class="btn btn-outline-warning text-start">
+                        <i class="bi bi-journal-plus"></i> Create Course
+                    </a>
+                    <a asp-controller="CourseResult" asp-action="Create" class="btn btn-outline-danger text-start">
+                        <i class="bi bi-clipboard-plus"></i> Add Result
+                    </a>
+                </div>
+
+                <hr class="my-4" />
+
+                <h6 class="fw-bold mb-3">
+                    <i class="bi bi-info-circle text-primary me-2"></i>
+                    System Summary
+                </h6>
+                <ul class="list-unstyled mb-0">
+                    <li class="d-flex justify-content-between py-2 border-bottom">
+                        <span class="text-muted fs-13">Total Entities</span>
+                        <strong>@(Model.TotalDepartments + Model.TotalInstructors + Model.TotalTrainees + Model.TotalCourses)</strong>
+                    </li>
+                    <li class="d-flex justify-content-between py-2 border-bottom">
+                        <span class="text-muted fs-13">Avg Trainees/Dept</span>
+                        <strong>@(Model.TotalDepartments > 0 ? (Model.TotalTrainees / Model.TotalDepartments) : 0)</strong>
+                    </li>
+                    <li class="d-flex justify-content-between py-2">
+                        <span class="text-muted fs-13">Avg Courses/Dept</span>
+                        <strong>@(Model.TotalDepartments > 0 ? (Model.TotalCourses / Model.TotalDepartments) : 0)</strong>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>

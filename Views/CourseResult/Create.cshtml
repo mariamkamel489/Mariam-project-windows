@@ -1,0 +1,50 @@
+@model TrainingCenterMVC.Models.CourseResult
+@{
+    ViewData["Title"] = "Add Course Result";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#ec4899,#db2777)"><i class="bi bi-clipboard-plus"></i></div>
+        <div><h1>Add Course Result</h1><small>Record a trainee's result</small></div>
+    </div>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Back</a>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="tc-card">
+            <div class="card-body p-4">
+                <form asp-action="Create" method="post">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+                    <div class="mb-4">
+                        <label asp-for="TraineeId" class="form-label"></label>
+                        <select asp-for="TraineeId" asp-items="ViewBag.Trainees" class="form-select">
+                            <option value="">-- Select Trainee --</option>
+                        </select>
+                        <span asp-validation-for="TraineeId" class="text-danger small"></span>
+                    </div>
+                    <div class="mb-4">
+                        <label asp-for="CourseId" class="form-label"></label>
+                        <select asp-for="CourseId" asp-items="ViewBag.Courses" class="form-select">
+                            <option value="">-- Select Course --</option>
+                        </select>
+                        <span asp-validation-for="CourseId" class="text-danger small"></span>
+                    </div>
+                    <div class="mb-4">
+                        <label asp-for="Degree" class="form-label"></label>
+                        <input asp-for="Degree" class="form-control" type="number" min="0" max="100" placeholder="Enter degree (0-100)" />
+                        <span asp-validation-for="Degree" class="text-danger small"></span>
+                    </div>
+                    <div class="d-flex gap-2 justify-content-end">
+                        <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                        <button type="submit" class="btn btn-primary"><i class="bi bi-check-lg"></i> Save Result</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts { @{await Html.RenderPartialAsync("_ValidationScriptsPartial");} }

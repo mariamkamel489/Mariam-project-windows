@@ -1,0 +1,45 @@
+@model TrainingCenterMVC.Models.Instructor
+@{
+    ViewData["Title"] = "Delete Instructor";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#ef4444,#dc2626)"><i class="bi bi-trash3"></i></div>
+        <div><h1>Delete Instructor</h1><small>This action cannot be undone</small></div>
+    </div>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="tc-card border-danger">
+            <div class="card-body p-4">
+                <div class="text-center mb-4">
+                    @if (!string.IsNullOrEmpty(Model.ImagePath))
+                    {
+                        <img src="@Model.ImagePath" class="avatar-lg mx-auto d-block" />
+                    }
+                    else
+                    {
+                        <div class="avatar-placeholder mx-auto" style="width:80px;height:80px;font-size:32px;border-radius:16px;background:linear-gradient(135deg,#0ea5e9,#0284c7)">
+                            @Model.Name[0].ToString().ToUpper()
+                        </div>
+                    }
+                    <h5 class="fw-bold mt-3">@Model.Name</h5>
+                    <span class="badge bg-primary-subtle text-primary">@(Model.Department?.Name)</span>
+                </div>
+
+                <div class="alert alert-danger"><i class="bi bi-exclamation-triangle-fill me-2"></i>Are you sure you want to delete this instructor?</div>
+
+                <form asp-action="Delete" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="Id" />
+                    <div class="d-flex gap-2 justify-content-end">
+                        <a asp-action="Index" class="btn btn-outline-secondary"><i class="bi bi-x-lg"></i> Cancel</a>
+                        <button type="submit" class="btn btn-danger"><i class="bi bi-trash3"></i> Delete Instructor</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

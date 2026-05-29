@@ -1,0 +1,50 @@
+@model TrainingCenterMVC.Models.Department
+@{
+    ViewData["Title"] = "Add Department";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon"><i class="bi bi-building-add"></i></div>
+        <div><h1>Add Department</h1><small>Fill in the details below</small></div>
+    </div>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">
+        <i class="bi bi-arrow-left"></i> Back
+    </a>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="tc-card">
+            <div class="card-body p-4">
+                <form asp-action="Create" method="post">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                    <div class="mb-4">
+                        <label asp-for="Name" class="form-label"></label>
+                        <input asp-for="Name" class="form-control" placeholder="e.g. Computer Science" />
+                        <span asp-validation-for="Name" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="Manager" class="form-label"></label>
+                        <input asp-for="Manager" class="form-control" placeholder="e.g. Dr. Jane Smith" />
+                        <span asp-validation-for="Manager" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-flex gap-2 justify-content-end mt-4">
+                        <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bi bi-check-lg"></i> Save Department
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

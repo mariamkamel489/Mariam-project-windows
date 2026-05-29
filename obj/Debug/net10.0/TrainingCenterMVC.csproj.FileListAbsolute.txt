@@ -1,0 +1,376 @@
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\appsettings.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\TrainingCenterMVC.staticwebassets.runtime.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\TrainingCenterMVC.staticwebassets.endpoints.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\TrainingCenterMVC.exe
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\TrainingCenterMVC.deps.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\TrainingCenterMVC.runtimeconfig.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\TrainingCenterMVC.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\TrainingCenterMVC.pdb
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Humanizer.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Npgsql.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.csproj.AssemblyReference.cache
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.AssemblyInfoInputs.cache
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.AssemblyInfo.cs
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.csproj.CoreCompileInputs.cache
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.RazorAssemblyInfo.cache
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.RazorAssemblyInfo.cs
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\scopedcss\bundle\TrainingCenterMVC.styles.css
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\scopedcss\projectbundle\TrainingCenterMVC.bundle.scp.css
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\hc9sppvzy8-{0}-a6ql0rj1jc-a6ql0rj1jc.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\5pm1tsdiem-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\027zqfnw9s-{0}-5m1yxx6f4p-5m1yxx6f4p.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\nzowss3o77-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\l6tswn59gq-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\gjzrq5k5k0-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\6xvq7q3va0-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\gsq8hows2g-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\8q9bkiodzq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\r36uq3vdai-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\e7msovufin-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\2a7vll6wbq-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\c9ii01aim6-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\lase6ap39w-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\qmqgcc16b8-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\xl7h79qea7-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\hu9nvbf4hn-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\owfbesr81y-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\r65qstmrby-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\5ycbw0kogh-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\kbexcsduc0-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\89vdycnu60-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\fulfff54ar-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\4hus9poycf-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\d4e27zjx0a-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\zkgaijpfqm-{0}-06098lyss8-06098lyss8.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\jko5zydzgm-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\pzjvveca7u-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\6tfh8rs3pe-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\fbvivp4lbf-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\ztnkgfkzfp-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\njn6rf1kdv-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\pdyj7ogci5-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\d7feoxc7qx-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\6mme7gmfmo-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\lxat23hit2-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\r4d33aw0xb-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\vjdrk8bug2-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\7lmpjzko3h-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\3jw6mt4553-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\u16hgp7n5c-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\dtofc18u5x-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\nczsjzv6eo-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\9q6hr0nj2i-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\7g5b5pxo2m-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\j0rqe5ppaj-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\0d91yanshb-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\6yht0h6e69-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\z1rxz96c0y-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\wcty4ug7cx-{0}-356vix0kms-356vix0kms.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\qf4m00bbf4-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\nnu0jy2r6k-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\9nvb9aa4yr-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\da4c7q18ie-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\7l2pgdify6-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\50h5mcuchx-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\f2hefdrbhq-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\vjcpbmfxzx-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\rcvnia6ihc-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\ig0jwdkbrd-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\bvnom844k8-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\rzmcw6pm16-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\kta1yawj64-{0}-irxqr14kzp-irxqr14kzp.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\compressed\8l9gjpx1yl-{0}-irxqr14kzp-irxqr14kzp.gz
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\Training.490E7890.Up2Date
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\refint\TrainingCenterMVC.dll
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.pdb
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\TrainingCenterMVC.genruntimeconfig.cache
+C:\Users\ArabTech\.gemini\antigravity-ide\scratch\TrainingCenterMVC\obj\Debug\net10.0\ref\TrainingCenterMVC.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\TrainingCenterMVC.staticwebassets.endpoints.json
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\appsettings.json
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\TrainingCenterMVC.staticwebassets.runtime.json
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\TrainingCenterMVC.exe
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\TrainingCenterMVC.deps.json
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\TrainingCenterMVC.runtimeconfig.json
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\TrainingCenterMVC.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\TrainingCenterMVC.pdb
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Humanizer.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Npgsql.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.csproj.AssemblyReference.cache
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.AssemblyInfoInputs.cache
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.AssemblyInfo.cs
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.csproj.CoreCompileInputs.cache
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.RazorAssemblyInfo.cache
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.RazorAssemblyInfo.cs
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\scopedcss\bundle\TrainingCenterMVC.styles.css
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\scopedcss\projectbundle\TrainingCenterMVC.bundle.scp.css
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\hc9sppvzy8-{0}-a6ql0rj1jc-a6ql0rj1jc.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\5pm1tsdiem-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\027zqfnw9s-{0}-5m1yxx6f4p-5m1yxx6f4p.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\nzowss3o77-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\l6tswn59gq-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\gjzrq5k5k0-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\6xvq7q3va0-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\gsq8hows2g-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\8q9bkiodzq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\r36uq3vdai-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\e7msovufin-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\2a7vll6wbq-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\c9ii01aim6-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\lase6ap39w-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\qmqgcc16b8-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\xl7h79qea7-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\hu9nvbf4hn-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\owfbesr81y-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\r65qstmrby-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\5ycbw0kogh-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\kbexcsduc0-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\89vdycnu60-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\fulfff54ar-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\4hus9poycf-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\d4e27zjx0a-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\zkgaijpfqm-{0}-06098lyss8-06098lyss8.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\jko5zydzgm-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\pzjvveca7u-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\6tfh8rs3pe-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\fbvivp4lbf-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\ztnkgfkzfp-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\njn6rf1kdv-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\pdyj7ogci5-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\d7feoxc7qx-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\6mme7gmfmo-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\lxat23hit2-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\r4d33aw0xb-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\vjdrk8bug2-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\7lmpjzko3h-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\3jw6mt4553-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\u16hgp7n5c-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\dtofc18u5x-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\nczsjzv6eo-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\9q6hr0nj2i-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\7g5b5pxo2m-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\j0rqe5ppaj-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\0d91yanshb-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\6yht0h6e69-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\z1rxz96c0y-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\wcty4ug7cx-{0}-356vix0kms-356vix0kms.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\qf4m00bbf4-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\nnu0jy2r6k-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\9nvb9aa4yr-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\da4c7q18ie-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\7l2pgdify6-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\50h5mcuchx-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\f2hefdrbhq-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\vjcpbmfxzx-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\rcvnia6ihc-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\ig0jwdkbrd-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\bvnom844k8-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\rzmcw6pm16-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\kta1yawj64-{0}-irxqr14kzp-irxqr14kzp.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\compressed\8l9gjpx1yl-{0}-irxqr14kzp-irxqr14kzp.gz
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\Training.490E7890.Up2Date
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.dll
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\refint\TrainingCenterMVC.dll
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.pdb
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\TrainingCenterMVC.genruntimeconfig.cache
+C:\Users\ArabTech\Desktop\Windows project\obj\Debug\net10.0\ref\TrainingCenterMVC.dll

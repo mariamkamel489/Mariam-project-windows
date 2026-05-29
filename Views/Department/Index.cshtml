@@ -1,0 +1,81 @@
+@model IEnumerable<TrainingCenterMVC.Models.Department>
+@{
+    ViewData["Title"] = "Departments";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon"><i class="bi bi-building"></i></div>
+        <div>
+            <h1>Departments</h1>
+            <small>@Model.Count() department(s) registered</small>
+        </div>
+    </div>
+    <a asp-action="Create" class="btn btn-primary">
+        <i class="bi bi-plus-lg"></i> Add Department
+    </a>
+</div>
+
+<div class="tc-table-wrapper">
+    <div class="tc-table-header">
+        <span class="fw-semibold text-muted fs-13">All Departments</span>
+    </div>
+    <div class="table-responsive">
+        <table class="table tc-datatable">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Department Name</th>
+                    <th>Manager</th>
+                    <th class="text-center">Instructors</th>
+                    <th class="text-center">Trainees</th>
+                    <th class="text-center">Courses</th>
+                    <th class="text-center">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var dept in Model)
+                {
+                    <tr>
+                        <td class="text-muted">#@dept.Id</td>
+                        <td>
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="avatar-placeholder avatar-sm" style="width:32px;height:32px;font-size:13px;background:linear-gradient(135deg,#6366f1,#4f46e5)">
+                                    @dept.Name[0].ToString().ToUpper()
+                                </div>
+                                <span class="fw-semibold">@dept.Name</span>
+                            </div>
+                        </td>
+                        <td><i class="bi bi-person-fill text-muted me-1"></i>@dept.Manager</td>
+                        <td class="text-center">
+                            <span class="badge bg-info-subtle text-info border border-info-subtle">@dept.Instructors.Count</span>
+                        </td>
+                        <td class="text-center">
+                            <span class="badge bg-success-subtle text-success border border-success-subtle">@dept.Trainees.Count</span>
+                        </td>
+                        <td class="text-center">
+                            <span class="badge bg-warning-subtle text-warning border border-warning-subtle">@dept.Courses.Count</span>
+                        </td>
+                        <td class="text-center">
+                            <div class="d-flex justify-content-center gap-1">
+                                <a asp-action="Details" asp-route-id="@dept.Id" class="btn btn-icon btn-outline-info btn-sm" title="Details">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a asp-action="Edit" asp-route-id="@dept.Id" class="btn btn-icon btn-outline-primary btn-sm" title="Edit">
+                                    <i class="bi bi-pencil"></i>
+                                </a>
+                                <form asp-action="Delete" asp-route-id="@dept.Id" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <button type="button" class="btn btn-icon btn-outline-danger btn-sm btn-delete-confirm"
+                                            data-name="@dept.Name" title="Delete">
+                                        <i class="bi bi-trash3"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

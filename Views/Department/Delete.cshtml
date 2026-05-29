@@ -1,0 +1,54 @@
+@model TrainingCenterMVC.Models.Department
+@{
+    ViewData["Title"] = "Delete Department";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#ef4444,#dc2626)">
+            <i class="bi bi-trash3"></i>
+        </div>
+        <div><h1>Delete Department</h1><small>This action cannot be undone</small></div>
+    </div>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="tc-card border-danger">
+            <div class="card-body p-4">
+                <div class="alert alert-danger d-flex align-items-center gap-2 mb-4">
+                    <i class="bi bi-exclamation-triangle-fill fs-5"></i>
+                    <div>
+                        <strong>Warning!</strong> Deleting this department will fail if it has related instructors, trainees, or courses.
+                    </div>
+                </div>
+
+                <dl class="row">
+                    <dt class="col-sm-4">Department Name</dt>
+                    <dd class="col-sm-8">@Model.Name</dd>
+                    <dt class="col-sm-4">Manager</dt>
+                    <dd class="col-sm-8">@Model.Manager</dd>
+                    <dt class="col-sm-4">Instructors</dt>
+                    <dd class="col-sm-8">@Model.Instructors.Count</dd>
+                    <dt class="col-sm-4">Trainees</dt>
+                    <dd class="col-sm-8">@Model.Trainees.Count</dd>
+                    <dt class="col-sm-4">Courses</dt>
+                    <dd class="col-sm-8">@Model.Courses.Count</dd>
+                </dl>
+
+                <form asp-action="Delete" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="Id" />
+                    <div class="d-flex gap-2 justify-content-end mt-4">
+                        <a asp-action="Index" class="btn btn-outline-secondary">
+                            <i class="bi bi-x-lg"></i> Cancel
+                        </a>
+                        <button type="submit" class="btn btn-danger">
+                            <i class="bi bi-trash3"></i> Confirm Delete
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

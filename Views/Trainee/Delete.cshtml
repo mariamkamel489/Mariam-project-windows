@@ -1,0 +1,35 @@
+@model TrainingCenterMVC.Models.Trainee
+@{
+    ViewData["Title"] = "Delete Trainee";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#ef4444,#dc2626)"><i class="bi bi-trash3"></i></div>
+        <div><h1>Delete Trainee</h1><small>This action cannot be undone</small></div>
+    </div>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="tc-card border-danger">
+            <div class="card-body p-4 text-center">
+                @if (!string.IsNullOrEmpty(Model.ImagePath))
+                {<img src="@Model.ImagePath" class="avatar-lg mx-auto d-block mb-3" />}
+                else
+                {<div class="avatar-placeholder mx-auto mb-3" style="width:80px;height:80px;font-size:32px;border-radius:50%;background:linear-gradient(135deg,#10b981,#059669)">@Model.Name[0].ToString().ToUpper()</div>}
+                <h5 class="fw-bold">@Model.Name</h5>
+                <span class="badge bg-secondary mb-3">Grade: @Model.Grade</span>
+                <div class="alert alert-danger text-start"><i class="bi bi-exclamation-triangle-fill me-2"></i>Are you sure you want to delete <strong>@Model.Name</strong>? All course results will also be deleted.</div>
+                <form asp-action="Delete" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="Id" />
+                    <div class="d-flex gap-2 justify-content-center">
+                        <a asp-action="Index" class="btn btn-outline-secondary"><i class="bi bi-x-lg"></i> Cancel</a>
+                        <button type="submit" class="btn btn-danger"><i class="bi bi-trash3"></i> Delete Trainee</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

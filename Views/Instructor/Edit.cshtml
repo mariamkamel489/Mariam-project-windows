@@ -1,0 +1,94 @@
+@model TrainingCenterMVC.ViewModels.InstructorViewModel
+@{
+    ViewData["Title"] = "Edit Instructor";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#0ea5e9,#0284c7)"><i class="bi bi-pencil-square"></i></div>
+        <div><h1>Edit Instructor</h1><small>Update instructor details</small></div>
+    </div>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Back</a>
+</div>
+
+<div class="row">
+    <div class="col-lg-8">
+        <div class="tc-card">
+            <div class="card-body p-4">
+                <form asp-action="Edit" method="post" enctype="multipart/form-data">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="Id" />
+                    <input type="hidden" asp-for="ExistingImagePath" />
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label asp-for="Name" class="form-label"></label>
+                            <input asp-for="Name" class="form-control" />
+                            <span asp-validation-for="Name" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="Salary" class="form-label"></label>
+                            <div class="input-group">
+                                <span class="input-group-text">$</span>
+                                <input asp-for="Salary" class="form-control" type="number" step="0.01" min="0" />
+                            </div>
+                            <span asp-validation-for="Salary" class="text-danger small"></span>
+                        </div>
+                        <div class="col-12">
+                            <label asp-for="Address" class="form-label"></label>
+                            <input asp-for="Address" class="form-control" />
+                            <span asp-validation-for="Address" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="DepartmentId" class="form-label"></label>
+                            <select asp-for="DepartmentId" asp-items="ViewBag.Departments" class="form-select"></select>
+                            <span asp-validation-for="DepartmentId" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="CourseId" class="form-label"></label>
+                            <select asp-for="CourseId" asp-items="ViewBag.Courses" class="form-select">
+                                <option value="">-- No Course --</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-2 justify-content-end mt-4">
+                        <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                        <button type="submit" class="btn btn-primary"><i class="bi bi-check-lg"></i> Update Instructor</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="tc-card">
+            <div class="card-body p-4">
+                <h6 class="fw-semibold mb-3"><i class="bi bi-image me-2 text-primary"></i>Profile Photo</h6>
+                <div class="img-preview-box text-center mb-3">
+                    @if (!string.IsNullOrEmpty(Model.ExistingImagePath))
+                    {
+                        <img id="imagePreview" src="@Model.ExistingImagePath" alt="Current Photo"
+                             style="max-width:150px;max-height:150px;object-fit:cover;border-radius:8px" />
+                    }
+                    else
+                    {
+                        <i class="bi bi-person-circle" style="font-size:60px;color:var(--border-color)"></i>
+                        <p class="text-muted small mt-2">No photo uploaded</p>
+                    }
+                </div>
+                <form asp-action="Edit" method="post" enctype="multipart/form-data">
+                    <input type="file" id="imageFileInput" asp-for="ImageFile" class="form-control"
+                           accept=".jpg,.jpeg,.png,.gif,.webp" />
+                    <span asp-validation-for="ImageFile" class="text-danger small"></span>
+                    <p class="text-muted small mt-2">Leave empty to keep current photo.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

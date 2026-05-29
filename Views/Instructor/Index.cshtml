@@ -1,0 +1,98 @@
+@model IEnumerable<TrainingCenterMVC.Models.Instructor>
+@{
+    ViewData["Title"] = "Instructors";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#0ea5e9,#0284c7)">
+            <i class="bi bi-person-badge"></i>
+        </div>
+        <div>
+            <h1>Instructors</h1>
+            <small>@Model.Count() instructor(s) registered</small>
+        </div>
+    </div>
+    <a asp-action="Create" class="btn btn-primary">
+        <i class="bi bi-plus-lg"></i> Add Instructor
+    </a>
+</div>
+
+<div class="tc-table-wrapper">
+    <div class="tc-table-header">
+        <span class="fw-semibold text-muted fs-13">All Instructors</span>
+    </div>
+    <div class="table-responsive">
+        <table class="table tc-datatable">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Instructor</th>
+                    <th>Department</th>
+                    <th>Course</th>
+                    <th>Salary</th>
+                    <th>Address</th>
+                    <th class="text-center">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var inst in Model)
+                {
+                    <tr>
+                        <td class="text-muted">#@inst.Id</td>
+                        <td>
+                            <div class="d-flex align-items-center gap-2">
+                                @if (!string.IsNullOrEmpty(inst.ImagePath))
+                                {
+                                    <img src="@inst.ImagePath" alt="@inst.Name" class="avatar-sm" />
+                                }
+                                else
+                                {
+                                    <div class="avatar-placeholder avatar-sm" style="width:36px;height:36px;font-size:14px;background:linear-gradient(135deg,#0ea5e9,#0284c7)">
+                                        @inst.Name[0].ToString().ToUpper()
+                                    </div>
+                                }
+                                <span class="fw-semibold">@inst.Name</span>
+                            </div>
+                        </td>
+                        <td>
+                            @if (inst.Department != null)
+                            {
+                                <span class="badge bg-primary-subtle text-primary border border-primary-subtle">@inst.Department.Name</span>
+                            }
+                        </td>
+                        <td>
+                            @if (inst.Course != null)
+                            {
+                                <span class="badge bg-info-subtle text-info border border-info-subtle">@inst.Course.Name</span>
+                            }
+                            else
+                            {
+                                <span class="text-muted small">—</span>
+                            }
+                        </td>
+                        <td class="fw-semibold text-success">$@inst.Salary.ToString("N0")</td>
+                        <td class="text-muted small">@inst.Address</td>
+                        <td class="text-center">
+                            <div class="d-flex justify-content-center gap-1">
+                                <a asp-action="Details" asp-route-id="@inst.Id" class="btn btn-icon btn-outline-info btn-sm" title="Details">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a asp-action="Edit" asp-route-id="@inst.Id" class="btn btn-icon btn-outline-primary btn-sm" title="Edit">
+                                    <i class="bi bi-pencil"></i>
+                                </a>
+                                <form asp-action="Delete" asp-route-id="@inst.Id" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <button type="button" class="btn btn-icon btn-outline-danger btn-sm btn-delete-confirm"
+                                            data-name="@inst.Name" title="Delete">
+                                        <i class="bi bi-trash3"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

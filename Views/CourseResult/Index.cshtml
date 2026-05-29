@@ -1,0 +1,64 @@
+@model IEnumerable<TrainingCenterMVC.Models.CourseResult>
+@{
+    ViewData["Title"] = "Course Results";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#ec4899,#db2777)"><i class="bi bi-clipboard-data"></i></div>
+        <div><h1>Course Results</h1><small>@Model.Count() result(s) recorded</small></div>
+    </div>
+    <a asp-action="Create" class="btn btn-primary"><i class="bi bi-plus-lg"></i> Add Result</a>
+</div>
+
+<div class="tc-table-wrapper">
+    <div class="tc-table-header"><span class="fw-semibold text-muted fs-13">All Course Results</span></div>
+    <div class="table-responsive">
+        <table class="table tc-datatable">
+            <thead>
+                <tr>
+                    <th>#</th><th>Trainee</th><th>Course</th><th>Department</th><th class="text-center">Degree</th><th class="text-center">Status</th><th class="text-center">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var cr in Model)
+                {
+                    var passed = cr.Course != null && cr.Degree >= cr.Course.MinDegree;
+                    <tr>
+                        <td class="text-muted">#@cr.Id</td>
+                        <td class="fw-semibold">@(cr.Trainee?.Name ?? "N/A")</td>
+                        <td>@(cr.Course?.Name ?? "N/A")</td>
+                        <td>@if(cr.Course?.Department != null){<span class="badge bg-primary-subtle text-primary border border-primary-subtle">@cr.Course.Department.Name</span>}</td>
+                        <td class="text-center">
+                            <span class="fw-bold @(passed ? "text-success" : "text-danger")">@cr.Degree</span>
+                            @if (cr.Course != null)
+                            {
+                                <div class="degree-bar mt-1" style="min-width:80px">
+                                    <div class="degree-bar-fill" style="width:@cr.Degree%;background:@(passed?"#10b981":"#ef4444")"></div>
+                                </div>
+                                <small class="text-muted">/ @cr.Course.Degree</small>
+                            }
+                        </td>
+                        <td class="text-center">
+                            @if (passed)
+                            {<span class="badge bg-success-subtle text-success border border-success-subtle"><i class="bi bi-check-circle me-1"></i>Passed</span>}
+                            else
+                            {<span class="badge bg-danger-subtle text-danger border border-danger-subtle"><i class="bi bi-x-circle me-1"></i>Failed</span>}
+                        </td>
+                        <td class="text-center">
+                            <div class="d-flex justify-content-center gap-1">
+                                <a asp-action="Details" asp-route-id="@cr.Id" class="btn btn-icon btn-outline-info btn-sm"><i class="bi bi-eye"></i></a>
+                                <a asp-action="Edit" asp-route-id="@cr.Id" class="btn btn-icon btn-outline-primary btn-sm"><i class="bi bi-pencil"></i></a>
+                                <form asp-action="Delete" asp-route-id="@cr.Id" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <button type="button" class="btn btn-icon btn-outline-danger btn-sm btn-delete-confirm"
+                                            data-name="Result #@cr.Id"><i class="bi bi-trash3"></i></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

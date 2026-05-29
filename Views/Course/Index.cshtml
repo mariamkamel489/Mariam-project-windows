@@ -1,0 +1,48 @@
+@model IEnumerable<TrainingCenterMVC.Models.Course>
+@{
+    ViewData["Title"] = "Courses";
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#f59e0b,#d97706)"><i class="bi bi-journal-bookmark"></i></div>
+        <div><h1>Courses</h1><small>@Model.Count() course(s) available</small></div>
+    </div>
+    <a asp-action="Create" class="btn btn-primary"><i class="bi bi-plus-lg"></i> Create Course</a>
+</div>
+
+<div class="tc-table-wrapper">
+    <div class="tc-table-header"><span class="fw-semibold text-muted fs-13">All Courses</span></div>
+    <div class="table-responsive">
+        <table class="table tc-datatable">
+            <thead>
+                <tr>
+                    <th>#</th><th>Course Name</th><th>Department</th><th class="text-center">Hours</th><th class="text-center">Max Degree</th><th class="text-center">Min Pass</th><th class="text-center">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in Model)
+                {
+                    <tr>
+                        <td class="text-muted">#@c.Id</td>
+                        <td><span class="fw-semibold">@c.Name</span></td>
+                        <td>@if(c.Department!=null){<span class="badge bg-primary-subtle text-primary border border-primary-subtle">@c.Department.Name</span>}</td>
+                        <td class="text-center"><span class="badge bg-info-subtle text-info border border-info-subtle">@c.Hours h</span></td>
+                        <td class="text-center"><span class="fw-bold text-primary">@c.Degree</span></td>
+                        <td class="text-center"><span class="badge bg-warning-subtle text-warning border border-warning-subtle">@c.MinDegree</span></td>
+                        <td class="text-center">
+                            <div class="d-flex justify-content-center gap-1">
+                                <a asp-action="Details" asp-route-id="@c.Id" class="btn btn-icon btn-outline-info btn-sm" title="Details"><i class="bi bi-eye"></i></a>
+                                <a asp-action="Edit" asp-route-id="@c.Id" class="btn btn-icon btn-outline-primary btn-sm" title="Edit"><i class="bi bi-pencil"></i></a>
+                                <form asp-action="Delete" asp-route-id="@c.Id" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <button type="button" class="btn btn-icon btn-outline-danger btn-sm btn-delete-confirm" data-name="@c.Name" title="Delete"><i class="bi bi-trash3"></i></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

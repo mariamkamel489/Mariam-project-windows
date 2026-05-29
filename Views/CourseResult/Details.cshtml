@@ -1,0 +1,60 @@
+@model TrainingCenterMVC.Models.CourseResult
+@{
+    ViewData["Title"] = "Result Details";
+    var passed = Model.Course != null && Model.Degree >= Model.Course.MinDegree;
+}
+
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-title-icon" style="background:linear-gradient(135deg,#ec4899,#db2777)"><i class="bi bi-clipboard-data"></i></div>
+        <div><h1>Course Result #@Model.Id</h1><small>Detailed result information</small></div>
+    </div>
+    <div class="d-flex gap-2">
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary btn-sm"><i class="bi bi-pencil"></i> Edit</a>
+        <a asp-action="Index" class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Back</a>
+    </div>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="tc-card">
+            <div class="card-body p-4 text-center">
+                <div class="mb-3">
+                    @if (passed)
+                    {<span class="badge bg-success fs-6 px-4 py-2"><i class="bi bi-trophy-fill me-2"></i>PASSED</span>}
+                    else
+                    {<span class="badge bg-danger fs-6 px-4 py-2"><i class="bi bi-x-circle-fill me-2"></i>FAILED</span>}
+                </div>
+
+                <div class="my-4">
+                    <div class="stat-number text-gradient" style="font-size:64px;font-weight:800">@Model.Degree</div>
+                    @if (Model.Course != null)
+                    {<p class="text-muted">out of <strong>@Model.Course.Degree</strong> &nbsp;|&nbsp; Min pass: <strong>@Model.Course.MinDegree</strong></p>}
+                    <div class="degree-bar" style="height:10px;max-width:300px;margin:0 auto">
+                        <div class="degree-bar-fill" style="width:@Model.Degree%;background:@(passed?"#10b981":"#ef4444")"></div>
+                    </div>
+                </div>
+
+                <hr />
+                <div class="row text-start g-3">
+                    <div class="col-6 detail-info-item">
+                        <label>Trainee</label>
+                        <p>@(Model.Trainee?.Name ?? "N/A")</p>
+                    </div>
+                    <div class="col-6 detail-info-item">
+                        <label>Course</label>
+                        <p>@(Model.Course?.Name ?? "N/A")</p>
+                    </div>
+                    <div class="col-6 detail-info-item">
+                        <label>Department</label>
+                        <p>@(Model.Course?.Department?.Name ?? "N/A")</p>
+                    </div>
+                    <div class="col-6 detail-info-item">
+                        <label>Credit Hours</label>
+                        <p>@(Model.Course?.Hours ?? 0) hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
